@@ -72,6 +72,8 @@ describe('generateMultiCollectionYaml', () => {
     expect(yaml).toContain('mdblist_list: https://mdblist.com/lists/u/alice-bob');
     expect(yaml).toContain('collection_order: custom');
     expect(yaml).toContain('sync_mode: sync');
+    // Kometa's global minimum (2) would otherwise drop single-movie lists
+    expect(yaml).toContain('minimum_items: 1');
     expect(yaml).toContain('label: MovieNight');
     expect(yaml).toContain('radarr_add_missing: true');
   });

@@ -278,6 +278,7 @@ export function generateMultiCollectionYaml(lists: ExportListResult[]): string {
     yaml += `    mdblist_list: ${list.mdblistUrl}\n`;
     yaml += `    collection_order: custom\n`;
     yaml += `    sync_mode: sync\n`;
+    yaml += `    minimum_items: 1\n`;
     yaml += `    label: ${MOVIENIGHT_PLEX_LABEL}\n`;
     yaml += `    radarr_add_missing: true\n`;
     yaml += `    radarr_search: true\n`;

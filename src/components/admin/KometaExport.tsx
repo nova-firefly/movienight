@@ -51,6 +51,7 @@ function generatePreviewYaml(lists: ExportedList[]): string {
     yaml += `    mdblist_list: ${url}\n`;
     yaml += `    collection_order: custom\n`;
     yaml += `    sync_mode: sync\n`;
+    yaml += `    minimum_items: 1\n`;
     yaml += `    radarr_add_missing: true\n`;
     yaml += `    radarr_search: true\n`;
     yaml += `    visible_home: true\n`;
